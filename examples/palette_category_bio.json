@@ -1,0 +1,8 @@
+{
+  "page_goal": "比较四组细胞表达模式",
+  "chart": "box_or_violin",
+  "theme": "cell",
+  "semantics": "categorical",
+  "group_count": 4,
+  "cautions": ["只有四组真实样本分布才可用箱线/小提琴", "保留样本量与单位", "点形或直接标签是颜色之外的第二编码"]
+}

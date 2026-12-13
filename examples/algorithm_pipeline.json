@@ -1,0 +1,10 @@
+{
+  "message": "解释一个由输入、预处理、核心变换和输出组成的算法流程",
+  "intent": "execution",
+  "material_type": "algorithm",
+  "relationship": "sequence",
+  "visual_count": 4,
+  "density": "medium",
+  "evidence_priority": "balanced",
+  "existing_template": true
+}

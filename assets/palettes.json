@@ -1,0 +1,50 @@
+{
+  "source_note": "Five user-supplied design inspiration boards, not official journal style guides; HEX from visible board labels. Sequential and diverging ramps below are original illustrative derivatives for presentation use, not copied or validated journal color maps.",
+  "palettes": {
+    "nature": {
+      "display_name": "Nature-inspired · 静谧综合科研",
+      "domains": ["general", "environment", "earth", "interdisciplinary", "formal"],
+      "colors": {"ocean_blue":"#2F4B6E","steel_blue":"#6B8CA8","sage_green":"#7CA982","ochre":"#E3C27B","terracotta":"#C96B4A","ivory":"#F7F2E7","charcoal":"#4B4B4B"},
+      "roles": {"canvas":"#F7F2E7","title":"#2F4B6E","body":"#4B4B4B","neutral":"#6B8CA8","accent":"#C96B4A"},
+      "categorical": ["#2F4B6E","#C96B4A","#7CA982","#6B8CA8","#E3C27B"],
+      "sequential": ["#E8EEE8","#BDD0C8","#91B2B0","#628C9E","#2F4B6E"],
+      "diverging": ["#2F4B6E","#6B8CA8","#F7F2E7","#E3C27B","#C96B4A"]
+    },
+    "cell": {
+      "display_name": "Cell-inspired · 生物组学",
+      "domains": ["biomedical", "biology", "medicine", "omics", "life_science"],
+      "colors": {"deep_navy":"#0B2D5B","ocean_teal":"#117A8B","cyan_blue":"#4CC9D3","mint_green":"#A6E3C1","sun_yellow":"#FFD166","coral_red":"#FF6B6B","ice_gray":"#E8EDF2","slate_blue":"#334E68"},
+      "roles": {"canvas":"#FFFFFF","title":"#0B2D5B","body":"#334E68","neutral":"#E8EDF2","accent":"#FF6B6B"},
+      "categorical": ["#0B2D5B","#117A8B","#4CC9D3","#A6E3C1","#FFD166","#FF6B6B"],
+      "sequential": ["#E8EDF2","#A6E3C1","#4CC9D3","#117A8B","#0B2D5B"],
+      "diverging": ["#0B2D5B","#4CC9D3","#E8EDF2","#FFD166","#FF6B6B"]
+    },
+    "climate": {
+      "display_name": "Climate-inspired · 气候自然系统",
+      "domains": ["climate", "environment", "geography", "earth"],
+      "colors": {"deep_ocean":"#0B3D91","glacier_blue":"#7EC8F8","coastal_teal":"#2BB3A7","forest_green":"#228B3C","earth_sand":"#E0C27B","sunset_orange":"#FF8C42","atmosphere_gray":"#4D5B66"},
+      "roles": {"canvas":"#FFFFFF","title":"#0B3D91","body":"#4D5B66","neutral":"#4D5B66","accent":"#FF8C42"},
+      "categorical": ["#0B3D91","#2BB3A7","#228B3C","#FF8C42","#7EC8F8","#E0C27B"],
+      "sequential": ["#EEF6FC","#BFDDF0","#7EC8F8","#3989B8","#0B3D91"],
+      "diverging": ["#0B3D91","#7EC8F8","#F4F3EC","#E0C27B","#FF8C42"]
+    },
+    "power": {
+      "display_name": "Power-inspired · 电力与系统工程",
+      "domains": ["power", "energy_systems", "engineering", "security", "computing"],
+      "colors": {"deep_blue":"#0B3D91","sky_blue":"#7EC8F8","teal_green":"#2BB3A7","forest_green":"#228B3C","earth_sand":"#E0C27B","sunset_orange":"#FF8C42","system_gray":"#4D5B66"},
+      "roles": {"canvas":"#FFFFFF","title":"#0B3D91","body":"#4D5B66","neutral":"#4D5B66","accent":"#FF8C42"},
+      "categorical": ["#0B3D91","#2BB3A7","#228B3C","#FF8C42","#7EC8F8","#E0C27B"],
+      "sequential": ["#EEF6FC","#BFDDF0","#7EC8F8","#3989B8","#0B3D91"],
+      "diverging": ["#0B3D91","#7EC8F8","#F4F3EC","#E0C27B","#FF8C42"]
+    },
+    "energy": {
+      "display_name": "Energy-inspired · 材料与储能",
+      "domains": ["battery", "materials", "chemistry", "electrochemistry", "energy"],
+      "colors": {"graphite_charcoal":"#2B2B2B","lithium_blue":"#3B9EFF","electrolyte_teal":"#27C3B8","manganese_violet":"#9B5DE5","copper_orange":"#FF8A3D","nickel_green":"#43B76B","ceramic_white":"#ECEFF4"},
+      "roles": {"canvas":"#FFFFFF","title":"#2B2B2B","body":"#2B2B2B","neutral":"#ECEFF4","accent":"#FF8A3D"},
+      "categorical": ["#3B9EFF","#27C3B8","#9B5DE5","#FF8A3D","#43B76B"],
+      "sequential": ["#ECEFF4","#C5E7EB","#8AD8DF","#27C3B8","#177A8A"],
+      "diverging": ["#3B9EFF","#8DC5EA","#ECEFF4","#F8B57F","#FF8A3D"]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "message": "说明客户端、服务器、密钥组件与计算接口之间的职责与边界",
+  "intent": "architecture",
+  "material_type": "algorithm",
+  "relationship": "hierarchy",
+  "visual_count": 5,
+  "density": "high",
+  "evidence_priority": "balanced",
+  "existing_template": false
+}

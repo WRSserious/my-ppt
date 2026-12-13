@@ -1,0 +1,11 @@
+{
+  "message": "展示算法运行时间如何随输入规模增加而变化",
+  "intent": "trend",
+  "material_type": "data",
+  "relationship": "trend",
+  "visual_count": 1,
+  "density": "medium",
+  "evidence_priority": "single",
+  "requires_exact_values": true,
+  "existing_template": true
+}

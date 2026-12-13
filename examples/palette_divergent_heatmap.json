@@ -1,0 +1,8 @@
+{
+  "page_goal": "展示与基线比较的有符号灵敏度矩阵",
+  "chart": "heatmap",
+  "theme": "power",
+  "semantics": "diverging",
+  "center": 0,
+  "cautions": ["明确灵敏度单位与中心", "中心为零而不是任意中位数", "同一组图使用同一尺度", "缺失值单独编码"]
+}

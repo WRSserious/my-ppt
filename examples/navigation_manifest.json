@@ -1,0 +1,91 @@
+{
+  "required": true,
+  "placement": "bottom",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "研究背景"
+    },
+    {
+      "id": "s2",
+      "title": "研究内容"
+    },
+    {
+      "id": "s3",
+      "title": "方案与安排"
+    }
+  ],
+  "pages": [
+    {
+      "role": "cover"
+    },
+    {
+      "role": "toc"
+    },
+    {
+      "role": "body",
+      "section": "s1"
+    },
+    {
+      "role": "body",
+      "section": "s1"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s2"
+    },
+    {
+      "role": "body",
+      "section": "s3"
+    },
+    {
+      "role": "body",
+      "section": "s3"
+    },
+    {
+      "role": "body",
+      "section": "s3"
+    },
+    {
+      "role": "body",
+      "section": "s3"
+    },
+    {
+      "role": "body",
+      "section": "s3"
+    },
+    {
+      "role": "thanks"
+    },
+    {
+      "role": "appendix"
+    },
+    {
+      "role": "appendix"
+    }
+  ]
+}
